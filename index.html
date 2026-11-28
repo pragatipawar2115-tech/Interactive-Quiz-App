@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quiz-card">
+    <header><span class="tag">QUICK QUIZ</span><h1>Test Your Knowledge</h1><p>Answer all questions and see your score.</p></header>
+    <section id="quiz" aria-live="polite">
+      <div class="progress-row"><span id="question-count">Question 1 of 5</span><span id="score-label">Score: 0</span></div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <h2 id="question">Question appears here</h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback"></p>
+      <button id="next-btn" class="primary" disabled>Next Question →</button>
+    </section>
+    <section id="result" hidden>
+      <div class="result-icon">🏆</div><h2>Quiz Completed!</h2><p id="result-message"></p><div id="final-score" class="final-score"></div>
+      <button id="restart-btn" class="primary">Play Again</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
